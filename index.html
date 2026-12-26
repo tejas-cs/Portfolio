@@ -20,9 +20,10 @@
     }
   })();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap');
-
 :root {
   --bg: #121110;
   --ink: #F3F1EC;
@@ -427,7 +428,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
 .entry-list li:last-child { margin-bottom: 0; }
 .entry-stack { margin-top: 16px; font-size: 12.5px; color: var(--ink-soft); }
 .entry-stack span:not(:last-child)::after { content: " \00B7 "; }
-.entry-links { margin-top: 18px; display: flex; align-items: center; gap: 16px; font-size: 12.5px; }
+.entry-links { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; font-size: 12.5px; }
 .entry-links .link-btn {
   display: inline-block; border: var(--rule); padding: 6px 14px;
   color: var(--ink); background: transparent; transition: border-color 0.25s ease;
@@ -596,7 +597,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
           <li><span class="tech-full">Express.js</span><span class="tech-badge" aria-hidden="true">Ex</span></li>
           <li><span class="tech-full">MongoDB</span><span class="tech-badge" aria-hidden="true">Mo</span></li>
           <li><span class="tech-full">JavaScript</span><span class="tech-badge" aria-hidden="true">Js</span></li>
-          <li><span class="tech-full">Redux</span><span class="tech-badge" aria-hidden="true">Rx</span></li>
+          <li><span class="tech-full">Socket.io</span><span class="tech-badge" aria-hidden="true">So</span></li>
           <li><span class="tech-full">MySQL</span><span class="tech-badge" aria-hidden="true">Sq</span></li>
           <li><span class="tech-full">Git</span><span class="tech-badge" aria-hidden="true">Gt</span></li>
         </ul>
@@ -615,7 +616,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
       </div>
     </div>
 
-    <p class="hero-foot">B.Tech CSE (AI) — graduating July 2026, open to full-time roles.</p>
+    <p class="hero-foot">B.Tech CSE (AI), 2026 graduate — immediate joiner, open to full-time roles.</p>
     <a class="scroll-cue underline-link" href="#about">keep scrolling ↓</a>
   </div>
 </main>
@@ -631,13 +632,13 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
 
 <section class="essay">
   <div class="essay-inner">
-    <p class="lede">I build complete, working projects rather than tutorials — a coding interview platform, a banking backend, a multiplayer game. Each one taught me something a course didn't.</p>
+    <p class="lede">I learn by building complete, deployed projects — a coding interview platform, a banking backend, a multiplayer game. I started from guided builds and I'm now hardening and extending them.</p>
 
-    <p>I'm finishing a B.Tech in Computer Science Engineering (AI specialization) and looking for an entry-level Software Developer or Full Stack Developer role. My stack is MERN — React and Redux up front, Node and Express behind, MongoDB underneath.</p>
+    <p>I'm finishing a B.Tech in Computer Science Engineering (AI specialization) and looking for an entry-level Software Developer or Full Stack Developer role. My stack is MERN — React up front, Node and Express behind, MongoDB underneath.</p>
 
     <table class="field-table">
-      <tr><td>Studying</td><td>B.Tech CSE (AI Specialization) — expected July 2026</td></tr>
-      <tr><td>Building with</td><td>React, Node.js, Express.js, MongoDB, Redux</td></tr>
+      <tr><td>Studying</td><td>B.Tech CSE (AI Specialization) — graduated 2026</td></tr>
+      <tr><td>Building with</td><td>React, Node.js, Express.js, MongoDB, Socket.io</td></tr>
       <tr><td>Practicing</td><td>Data structures & algorithms on LeetCode</td></tr>
       <tr><td>Open to</td><td>Entry-level Software Developer / Full Stack roles</td></tr>
     </table>
@@ -667,14 +668,15 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
         <span class="entry-year">2026</span>
       </div>
       <ul class="entry-list">
-        <li>In-browser code editor (VS Code-style) executing JavaScript, Python, and Java in an isolated sandbox with automated test-case evaluation.</li>
-        <li>Clerk authentication and protected REST APIs, with Inngest handling background workflows that sync data across MongoDB and Stream.</li>
-        <li>Live video, screen sharing, session recording, and chat via the Stream SDK — a session locks automatically once two people join.</li>
-        <li>Responsive, resizable multi-panel React/Tailwind frontend, deployed behind a single Express server.</li>
+        <li>In-browser code editor running JavaScript, Python, and Java through the JDoodle API, proxied by the Express backend, with output checked against expected results.</li>
+        <li>Clerk authentication and protected REST APIs, with Inngest background functions syncing user create/delete events to MongoDB and Stream.</li>
+        <li>Stream video calling and chat; the API enforces host and participant roles and rejects joins once a session has two people.</li>
+        <li>Responsive, resizable multi-panel React/Tailwind frontend, deployed on Render behind a single Express server.</li>
       </ul>
-      <p class="entry-stack"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Tailwind CSS</span><span>TanStack Query</span><span>Clerk</span><span>Stream</span><span>Inngest</span></p>
+      <p class="entry-stack"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Tailwind CSS</span><span>TanStack Query</span><span>Clerk</span><span>Stream</span><span>Inngest</span><span>JDoodle API</span></p>
       <div class="entry-links">
-        <a class="link-btn" href="https://github.com/tejas-cs" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-btn" href="https://github.com/tejas-cs/Talent-TS-Interview-Platform" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-btn" href="https://mern-video.onrender.com/" target="_blank" rel="noopener">Live demo</a>
       </div>
     </article>
 
@@ -684,14 +686,15 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
         <span class="entry-year">2025</span>
       </div>
       <ul class="entry-list">
-        <li>Double-entry ledger accounting — every transfer writes immutable debit/credit entries as the source of truth for balances.</li>
-        <li>Atomic multi-step transfers via MongoDB transactions, guarded by idempotency keys against duplicate requests.</li>
-        <li>Aggregation pipelines compute balances from ledger history in real time.</li>
-        <li>JWT auth with bcrypt hashing and a TTL-indexed token blacklist for secure logout; Nodemailer sends transfer/registration emails.</li>
+        <li>Double-entry ledger — every transfer writes immutable debit and credit entries, and balances are computed from ledger history with aggregation pipelines.</li>
+        <li>Atomic MongoDB transactions with per-user idempotency keys; fixed a race condition that allowed overdrafts by locking the source account inside the transaction.</li>
+        <li>Found and fixed an access-control flaw where any user could transfer from any account; added amount validation, JWT auth with a TTL-indexed token blacklist, HttpOnly cookies, Helmet, and rate limiting.</li>
+        <li>Jest and Supertest suite on an in-memory replica set, including a parallel-transfer test that failed before the fix and passes after.</li>
       </ul>
-      <p class="entry-stack"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Mongoose</span><span>JWT</span><span>bcrypt</span><span>Nodemailer</span></p>
+      <p class="entry-stack"><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Mongoose</span><span>JWT</span><span>bcryptjs</span><span>Jest</span></p>
       <div class="entry-links">
-        <a class="link-btn" href="https://github.com/tejas-cs" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-btn" href="https://github.com/tejas-cs/Banking-Ledger-System" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-btn" href="https://banking-ledger-system-pe4t.onrender.com/" target="_blank" rel="noopener">Live API</a>
       </div>
     </article>
 
@@ -701,16 +704,33 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
         <span class="entry-year">2025</span>
       </div>
       <ul class="entry-list">
-        <li>Socket.io auto-pairs connecting players into a room, assigning White, Black, or Spectator.</li>
+        <li>Socket.io assigns the first two connections White and Black; later connections become spectators.</li>
         <li>Chess.js handles server-side move validation and turn enforcement.</li>
-        <li>Board state and moves broadcast live over WebSockets, with drag-and-drop movement on the client.</li>
+        <li>Board state and moves are broadcast live over WebSockets, with drag-and-drop movement on the client.</li>
       </ul>
       <p class="entry-stack"><span>Node.js</span><span>Express.js</span><span>Socket.io</span><span>Chess.js</span><span>EJS</span></p>
       <div class="entry-links">
-        <a class="link-btn" href="https://github.com/tejas-cs" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-btn" href="https://github.com/tejas-cs/Chess" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-btn" href="https://chess-709h.onrender.com" target="_blank" rel="noopener">Live demo</a>
       </div>
     </article>
 
+
+    <article class="entry">
+      <div class="entry-head">
+        <h2 class="entry-title">Terminal Text Editor (C) &amp; Space Invaders (C++)</h2>
+        <span class="entry-year">2025</span>
+      </div>
+      <ul class="entry-list">
+        <li>Kilo-style editor in about 1,000 lines of C with no ncurses: termios raw mode, VT100 escape sequences, save, incremental search, and syntax highlighting. Guided build.</li>
+        <li>Space Invaders in C++ with Raylib: object-oriented structure for ship, aliens, lasers, and obstacles, collision handling, and a persisted high score. Guided build.</li>
+      </ul>
+      <p class="entry-stack"><span>C</span><span>C++</span><span>Raylib</span><span>termios</span></p>
+      <div class="entry-links">
+        <a class="link-btn" href="https://github.com/tejas-cs/Kilo-like-editor" target="_blank" rel="noopener">Editor on GitHub</a>
+        <a class="link-btn" href="https://github.com/tejas-cs/2D-space-invaders" target="_blank" rel="noopener">Game on GitHub</a>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -720,7 +740,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
 <div id="resume" class="section-block">
 <div class="resume-print-header">
   <h1>Tejas Sharma</h1>
-  <p class="resume-print-role">Full Stack Developer — B.Tech CSE (AI Specialization), expected Jul 2026</p>
+  <p class="resume-print-role">Full Stack Developer — B.Tech CSE (AI Specialization), 2026</p>
   <p class="resume-print-contact">github.com/tejas-cs &nbsp;·&nbsp; linkedin.com/in/tejas-sharma &nbsp;·&nbsp; leetcode.com/u/Tejas-Cs</p>
 </div>
 <section class="page-head">
@@ -739,7 +759,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
       <div class="resume-item">
         <div class="resume-item-head">
           <div><span class="resume-role">B.Tech, Computer Science Engineering (AI Specialization)</span> — <span class="resume-org">Dr. A.P.J. Abdul Kalam Technical University</span></div>
-          <span class="resume-date">Expected Jul 2026</span>
+          <span class="resume-date">2022 — 2026</span>
         </div>
         <ul>
           <li>CGPA: 7.5 / 10</li>
@@ -757,12 +777,13 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
     <div class="resume-section">
       <h2 class="resume-section-title">Technical Skills</h2>
       <dl class="skills-grid">
-        <dt>Languages</dt><dd>JavaScript (ES6+), HTML5, CSS3, Node.js, C++, C</dd>
-        <dt>Frontend</dt><dd>React.js, Redux, Responsive Web Design, REST APIs</dd>
-        <dt>Backend</dt><dd>Node.js, Express.js, RESTful API Design, JWT, Clerk</dd>
-        <dt>Databases</dt><dd>MongoDB, Mongoose, MySQL</dd>
-        <dt>Tools &amp; DevOps</dt><dd>Git, GitHub, Insomnia</dd>
-        <dt>Core Concepts</dt><dd>OOPS, DBMS, Operating Systems, Agile/SDLC</dd>
+        <dt>Languages</dt><dd>JavaScript (ES6+), C++, C, HTML5, CSS3</dd>
+        <dt>Frontend</dt><dd>React.js, Tailwind CSS, TanStack Query, Responsive Design</dd>
+        <dt>Backend</dt><dd>Node.js, Express.js, REST API Design, JWT, Clerk, Socket.io</dd>
+        <dt>Databases</dt><dd>MongoDB (Mongoose, transactions, aggregation), MySQL</dd>
+        <dt>Tools &amp; DevOps</dt><dd>Git, GitHub, Insomnia, Render</dd>
+        <dt>Core CS</dt><dd>Data Structures &amp; Algorithms, OOP, DBMS, Operating Systems</dd>
+        <dt>AI-Assisted</dt><dd>Claude Code, prompt engineering, AI-assisted debugging and code review</dd>
       </dl>
     </div>
 
@@ -773,28 +794,28 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
           <div><span class="resume-role">Talent-TS — Real-Time Coding Interview Platform</span></div>
           <span class="resume-date">2026</span>
         </div>
-        <ul><li>MERN app for live coding interviews with an in-browser code editor (JS/Python/Java sandbox), Clerk auth, Inngest workflows, and Stream-powered video, chat, and room-locking.</li></ul>
+        <ul><li>MERN app for live coding interviews: in-browser editor with JDoodle code execution, Clerk auth, Inngest workflows, and Stream video and chat.</li></ul>
       </div>
       <div class="resume-item">
         <div class="resume-item-head">
           <div><span class="resume-role">Ledger-Based Banking Transaction System</span></div>
           <span class="resume-date">2025</span>
         </div>
-        <ul><li>Double-entry ledger backend with atomic MongoDB transactions, idempotency keys, JWT auth with token blacklisting, and automated email notifications.</li></ul>
+        <ul><li>Double-entry ledger backend with concurrency-safe MongoDB transactions, per-user idempotency keys, immutable ledger entries, JWT auth, and a Jest/Supertest suite.</li></ul>
       </div>
       <div class="resume-item">
         <div class="resume-item-head">
           <div><span class="resume-role">Real-Time Multiplayer Chess</span></div>
           <span class="resume-date">2025</span>
         </div>
-        <ul><li>Two-player chess app with Socket.io room auto-pairing, Chess.js server-side move validation, and live board sync over WebSockets.</li></ul>
+        <ul><li>Real-time chess with Socket.io, Chess.js server-side move validation, and live board sync over WebSockets.</li></ul>
       </div>
       <p class="resume-web-only"><a class="underline-link" href="#projects">See the full projects section →</a></p>
     </div>
 
     <div class="resume-section">
       <h2 class="resume-section-title">Certifications</h2>
-      <p>MongoDB Certification · Deloitte Job Simulation (Forage) · Introduction to AI — IBM (2023) · Web Development (Infosys) · JPMorgan Chase Job Simulation (Forage) · SQL and Relational Databases (IBM)</p>
+      <p>MongoDB Certification · SQL and Relational Databases (IBM) · AI Fluency (Anthropic) · Claude Code 101 (Anthropic)</p>
     </div>
 
     <div class="resume-section">
@@ -837,7 +858,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
     </div>
     <div class="contact-row">
       <span class="contact-label">Status</span>
-      <span>Graduating Jul 2026 — open to entry-level roles</span>
+      <span>2026 graduate — immediate joiner, open to entry-level roles</span>
     </div>
   </div>
 </section>
@@ -850,7 +871,7 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
       <div class="footer-name">Tejas Sharma</div>
       <div class="footer-role">Full Stack Developer</div>
     </div>
-    <div class="footer-meta">Built with Next.js and Tailwind CSS.</div>
+    <div class="footer-meta">Hand-written HTML and CSS.</div>
     <div class="footer-links">
       <a href="https://github.com/tejas-cs" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/tejas-sharma-a840611b8/" target="_blank" rel="noopener">LinkedIn</a>
